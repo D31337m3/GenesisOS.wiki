@@ -3,7 +3,7 @@
 ## Supported Board/s at time of release: 
                                           
 
-* Waveshare ESP32-S3-Touch-AMOLED-1.8
+# ### * Waveshare ESP32-S3-Touch-AMOLED-1.8
 
 
 
